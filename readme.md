@@ -8,7 +8,7 @@ DotFiles for setting up a machine
 
 1. Install [Homebrew](https://brew.sh/)
 2. Run `brew` to setup and install software
-3. Run `stow bat diffnav ghdash ghostty git starship tuicr worktrunk zed zsh`
+3. Run `stow bat diffnav gh ghdash ghostty git starship tuicr worktrunk zed zsh`
 
 ## Outside of Brew/ZSH
 
