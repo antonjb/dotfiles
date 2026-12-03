@@ -17,10 +17,8 @@ setopt hist_reduce_blanks
 alias zshconfig="zed ~/.zshrc"
 alias ohmyzsh="zed ~/.oh-my-zsh"
 alias dl="cd ~/Downloads"
-alias dt="cd ~/Desktop"
 alias o="open"
 alias oo="open ."
-alias twistlp="cd ~/dev/doist/Twist-Landing-Pages"
 alias monorepo="cd ~/dev/doist/fullstack-monorepo"
 alias email="cd ~/dev/doist/Doist-Emails"
 alias yarn="corepack yarn"
@@ -75,3 +73,5 @@ prnum() {
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 source /Users/anton/.config/fzf/fzf-git.sh
+
+if command -v wt >/dev/null 2>&1; then eval "$(command wt config shell init zsh)"; fi
